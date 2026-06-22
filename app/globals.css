@@ -8,16 +8,16 @@
   --color-teal-deep: #70877F;
   --color-mist: #F5F0F6;
 
-  --font-display: var(--font-playfair), Georgia, serif;
-  --font-body: var(--font-inter), system-ui, sans-serif;
-  --font-mono: var(--font-jetbrains), "Courier New", monospace;
+  --font-display: var(--font-space-grotesk), "Space Grotesk", system-ui, sans-serif;
+  --font-body: var(--font-inter), "Inter", system-ui, sans-serif;
+  --font-mono: var(--font-syne-mono), "Syne Mono", monospace;
 
-  --font-size-display: clamp(3rem, 8vw, 7rem);
-  --line-height-display: 0.95;
-  --letter-spacing-display: -0.02em;
+  --font-size-display: clamp(2rem, 5vw, 4.5rem);
+  --line-height-display: 1.05;
+  --letter-spacing-display: -0.025em;
 
-  --font-size-headline: clamp(1.75rem, 4vw, 3.5rem);
-  --line-height-headline: 1.1;
+  --font-size-headline: clamp(1.25rem, 2.5vw, 2.25rem);
+  --line-height-headline: 1.2;
 
   --font-size-body: 1rem;
   --line-height-body: 1.7;

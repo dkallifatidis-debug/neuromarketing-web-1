@@ -76,7 +76,7 @@ export default function About({ isMobile = false }: AboutProps) {
             ref={headlineRef}
             style={{
               fontFamily: 'var(--font-display)',
-              fontSize: 'clamp(2.5rem, 5.5vw, 5rem)',
+              fontSize: 'var(--font-size-display)',
               lineHeight: '1.0',
               letterSpacing: '-0.02em',
               color: 'var(--color-text-primary)',

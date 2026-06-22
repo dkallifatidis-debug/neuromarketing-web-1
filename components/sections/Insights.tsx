@@ -91,7 +91,7 @@ export default function Insights({ isMobile = false }: InsightsProps) {
           <h2
             style={{
               fontFamily: 'var(--font-display)',
-              fontSize: 'clamp(2.5rem, 5.5vw, 5rem)',
+              fontSize: 'var(--font-size-display)',
               lineHeight: '1.0',
               letterSpacing: '-0.02em',
               color: 'var(--color-text-primary)',
@@ -142,7 +142,7 @@ export default function Insights({ isMobile = false }: InsightsProps) {
             <div
               style={{
                 fontFamily: 'var(--font-display)',
-                fontSize: 'clamp(4rem, 8vw, 7rem)',
+                fontSize: 'clamp(2rem, 4vw, 3.5rem)',
                 lineHeight: '0.9',
                 letterSpacing: '-0.03em',
                 color: 'var(--color-signal)',

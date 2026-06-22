@@ -90,8 +90,8 @@ export default function Hero({ isMobile = false }: HeroProps) {
         className="mb-8 max-w-[1000px]"
         style={{
           fontFamily: 'var(--font-display)',
-          fontSize: 'clamp(3.5rem, 10vw, 8.5rem)',
-          lineHeight: '0.93',
+          fontSize: 'var(--font-size-display)',
+          lineHeight: 'var(--line-height-display)',
           letterSpacing: '-0.03em',
           position: 'relative',
           zIndex: 1,
