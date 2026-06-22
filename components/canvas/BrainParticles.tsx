@@ -169,7 +169,7 @@ export default function BrainParticles({ isMobile }: BrainParticlesProps) {
   });
 
   return (
-    <points ref={pointsRef}>
+    <points ref={pointsRef} position={[0, 1.5, 0]}>
       <bufferGeometry>
         <bufferAttribute
           attach="attributes-position"

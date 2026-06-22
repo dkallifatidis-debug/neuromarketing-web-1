@@ -143,7 +143,7 @@ export default function Hero({ isMobile = false }: HeroProps) {
           color: 'var(--color-void)',
           backgroundColor: 'var(--color-impulse)',
           border: 'none',
-          borderRadius: '4px',
+          borderRadius: '12px',
           outlineColor: 'var(--color-signal)',
           position: 'relative',
           zIndex: 1,

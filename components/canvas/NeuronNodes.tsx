@@ -20,7 +20,7 @@ export default function NeuronNodes() {
   const radii: number[] = [0.25, 0.2, 0.3, 0.18, 0.35, 0.22, 0.28, 0.15, 0.32, 0.2, 0.25, 0.18, 0.22, 0.3];
 
   return (
-    <group ref={groupRef}>
+    <group ref={groupRef} position={[0, 1.5, 0]}>
       {NEURON_NODE_POSITIONS.map((pos, i) => {
         const r = radii[i] ?? 0.22;
         return (
